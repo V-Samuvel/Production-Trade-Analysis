@@ -224,7 +224,7 @@ The dashboard helps identify:
 
 ### Executive Overview
 
-![Executive Overview](Images/P1.png)
+![Executive Overview](Images/P1.png.png)
 
 ### Production & Plants
 
