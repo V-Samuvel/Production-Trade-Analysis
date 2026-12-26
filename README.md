@@ -228,23 +228,23 @@ The dashboard helps identify:
 
 ### Production & Plants
 
-![Production & Plants](Images/P2.png)
+![Production & Plants](Images/P2.png.png)
 
 ### Economy & Trade
 
-![Economy & Trade](Images/P3.png)
+![Economy & Trade](Images/P3.png.png)
 
 ### Performance & Efficiency
 
-![Performance & Efficiency](Images/P4.png)
+![Performance & Efficiency](Images/P4.png.png)
 
 ### Trade & Market
 
-![Trade & Market](Images/P5.png)
+![Trade & Market](Images/P5.png.png)
 
 ### Insights
 
-![Insights](Images/P6.png)
+![Insights](Images/P6.png.png)
 
 ---
 
